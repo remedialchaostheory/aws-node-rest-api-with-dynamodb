@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/remedialchaostheory/aws-node-rest-api-with-dynamodb#readme",
   "dependencies": {
-    "uuid": "^2.0.3"
+    "uuid": "^14.0.0"
   }
 }
